@@ -1,0 +1,28 @@
+通过  假设 SSX_Theorem_1_1 在 F_5 上的 18 个样本
+通过  假设 HollowCauchyDet 在 F_5 上的 18 个样本
+通过  假设 SSX_Theorem_1_1 在 F_7 上的 20 个样本
+通过  假设 HollowCauchyDet 在 F_7 上的 20 个样本
+通过  假设 SSX_Theorem_1_1 在 F_11 上的 20 个样本
+通过  假设 HollowCauchyDet 在 F_11 上的 20 个样本
+通过  假设 SSX_Theorem_1_1 在 F_13 上的 20 个样本
+通过  假设 HollowCauchyDet 在 F_13 上的 20 个样本
+通过  阴性对照：3 个变量时 cayleyOne 的积和式不等于右边（所以 Even 条件不能省）
+通过  p=3: SSXHaf 对所有偶数阶子集成立
+通过  p=3: sum_det_psub_Amat（k=0..p）
+通过  p=3: permanent_diagonal_add 随机样本
+通过  p=3: det_diagonal_add 随机样本
+通过  p=3: permanent_shift_sum（全部 z）
+通过  p=3: sun_conj_4_8_i_zmod
+通过  p=5: SSXHaf 对所有偶数阶子集成立
+通过  p=5: sum_det_psub_Amat（k=0..p）
+通过  p=5: permanent_diagonal_add 随机样本
+通过  p=5: det_diagonal_add 随机样本
+通过  p=5: permanent_shift_sum（全部 z）
+通过  p=5: sun_conj_4_8_i_zmod
+通过  p=7: SSXHaf 对所有偶数阶子集成立
+通过  p=7: sum_det_psub_Amat（k=0..p）
+通过  p=7: permanent_diagonal_add 随机样本
+通过  p=7: det_diagonal_add 随机样本
+通过  p=7: permanent_shift_sum（全部 z）
+通过  p=7: sun_conj_4_8_i_zmod
+全部通过

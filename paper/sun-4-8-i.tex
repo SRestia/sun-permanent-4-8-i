@@ -1,0 +1,95 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,microtype}
+\usepackage[margin=27mm]{geometry}
+\usepackage[colorlinks=true,allcolors=blue,pdfauthor={Shuo Zhang},pdftitle={A derangement permanent modulo an odd prime}]{hyperref}
+\DeclareMathOperator{\per}{per}
+\newcommand{\F}{\mathbb F}
+\newtheorem{theorem}{Theorem}
+\newenvironment{proof}{\par\noindent\textit{Proof.}\ }{\hfill$\square$\par}
+\newtheorem{lemma}[theorem]{Lemma}
+\title{A derangement permanent modulo an odd prime}
+\author{Shuo Zhang\\[2pt]\small Independent researcher \quad \href{https://orcid.org/0009-0001-3612-7703}{ORCID 0009-0001-3612-7703}}
+\date{5 December 2026}
+\raggedbottom
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove Conjecture 4.8(i) of Zhi-Wei Sun on a rational sum over derangements. Giving each fixed point a weight yields a polynomial congruence whose coefficients are signed Euler numbers. The proof combines an identity of She, Sun and Xia on even principal submatrices with the spectrum of a Cauchy-type matrix over the prime field.
+\end{abstract}
+\section{The congruence}
+Write $D(n)$ for the derangements of $\{1,\ldots,n\}$. Throughout, $p$ is an odd prime, $n=p-1$, $h=n/2$, and $\varepsilon=(-1)^h=\bigl(\frac{-1}{p}\bigr)$. Each denominator below is a unit in $\mathbb Z_{(p)}$.
+\begin{theorem}[Sun's Conjecture 4.8(i), {\cite{Sun}}]\label{main}
+For every odd prime $p$,
+\[
+ \sum_{\tau\in D(p-1)}\prod_{j=1}^{p-1}
+ \frac{j+\tau(j)}{j-\tau(j)}
+ \equiv 1-2\varepsilon\pmod p .
+\]
+\end{theorem}
+On $X=\F_p^\times$, let $R$ and $A$ have zero diagonal and respective off-diagonal entries
+\[
+ R_{xy}=\frac{x+y}{x-y},\qquad A_{xy}=\frac{x}{x-y}.
+\]
+In $P(z)=\per(zI+R)$ each fixed point contributes one factor of $z$. Reduction of the sum in Theorem~\ref{main} gives $P(0)$. Write $\mathcal E_j$ for the signed Euler numbers defined by $\operatorname{sech}(t)=\sum_{j\ge0}\mathcal E_jt^j/j!$, so $\mathcal E_0=1$ and $\mathcal E_2=-1$.
+\begin{theorem}\label{poly}
+The fixed-point enumerator in $\F_p[z]$ is
+\[
+ P(z)=\sum_{i=0}^{h}\mathcal E_{2i}\,z^{n-2i}-\varepsilon .
+\]
+\end{theorem}
+Yang and Zhang \cite[Theorem 3]{YZ} evaluate the diagonal-one specialization in equation (15) and settle the signed problem in Sun's part (ii) in equation (18). Here the diagonal varies, and the constant term counts derangements without a permutation sign.
+\newpage
+\section{Even principal submatrices}
+For $T\subseteq X$ let $R_T,A_T$ be the principal submatrices with index set $T$. Determinants and permanents on the empty set are one. For even $|T|=2j$ we use
+\begin{equation}\label{match}
+ \per(I+R_T)=(-4)^j\det A_T .
+\end{equation}
+Indeed, the permanent identity of She, Sun and Xia \cite[Theorem 1.1]{SSX} gives the left side as $(-4)^j$ times
+\[
+ \left(\prod_{x\in T} x\right)
+ \sum_{\mu}\prod_{\{x,y\}\in\mu}(x-y)^{-2},
+\]
+where $\mu$ ranges over perfect matchings of $T$. The sum is the determinant of the zero-diagonal Cauchy matrix $C_T$ with entries $1/(x-y)$ off the diagonal \cite[\S5, proof of Theorem 1.3(i)]{SSX}. The Cauchy cycle-sum cancellation underlying this expansion also appears in \cite[Lemma 3.1]{GLTW}. Multiplying row $x$ by $x$ gives $A_T$. Both identities specialize to $\F_p$ because clearing products of differences gives polynomial identities over $\mathbb Z$ and the elements of $T$ are distinct.
+
+Let $L$ denote the averaging operator $Lf(z)=(f(z+1)+f(z-1))/2$. Expanding the permanent by the indices using the added diagonal term $z$ gives
+\[
+ P(z\pm1)=\sum_{T\subseteq X}z^{n-|T|}\per(R_T\pm I).
+\]
+Since $R_T$ is skew-symmetric, transposition and homogeneity give $\per(R_T-I)=(-1)^{|T|}\per(R_T+I)$. Thus $L$ selects precisely the even subsets. With $e_k(A)=\sum_{|T|=k}\det A_T$, equation~\eqref{match} gives
+\begin{equation}\label{shift}
+ LP(z)=\sum_{j=0}^h (-4)^j e_{2j}(A)\,z^{n-2j}.
+\end{equation}
+\begin{lemma}\label{spectrum}
+In $\F_p[u]$ one has $\det(I+uA)=1-u^{p-1}$.
+\end{lemma}
+\begin{proof}
+For $0\le m\le p-2$, applying $A$ to $(x^m)_{x\in X}$ gives the same vector multiplied by $s_m=\sum_{v\in X\setminus\{1\}}v^m/(1-v)$, by writing $y=xv$ in row $x$. Substitution $v\mapsto 1-v$ gives $s_0=\sum_{v\in X\setminus\{1\}}1/v=-1$. Furthermore,
+\[
+ s_{m+1}-s_m=-\sum_{v\in X\setminus\{1\}}v^m.
+\]
+This equals $2$ for $m=0$ and $1$ for $1\le m<p-2$, by the power sums on $X$. Hence $s_m=m$ for $1\le m\le p-2$. The vectors form a Vandermonde basis and their eigenvalues exhaust $X$. The product of $1+u\lambda$ over $\lambda\in X$ equals $1-u^{p-1}$. This is also the power-sum calculation in \cite[Lemma 14]{YZ}.
+\end{proof}
+\newpage
+\section{Recovering the permanent}
+Lemma~\ref{spectrum} determines the coefficients $e_k(A)$ from the determinant. Equation~\eqref{shift} becomes
+\[
+ LP(z)=z^n-(-4)^h=z^n-\varepsilon,
+\]
+since $2^{p-1}=1$ in $\F_p$. Evaluate at $z=2k+1$, multiply by $(-1)^k$, and sum from $k=0$ to $p-1$. On the left the terms at $2,4,\ldots,2p-2$ cancel in pairs. The endpoints contribute $(P(0)+P(2p))/2=P(0)$. On the right the sum of the signs is one, and $(2k+1)^n=1$ except at $k=h$, where it vanishes. This yields $P(0)=1-\varepsilon-\varepsilon$, proving Theorem~\ref{main}.
+
+For the polynomial, define $Q_m(z)$ over the integers by
+\[
+ Q_m(z)=\sum_{r=0}^m \binom mr\mathcal E_r z^{m-r}.
+\]
+The Euler numbers are integral by the coefficient recurrence in $\cosh(t)\operatorname{sech}(t)=1$. The exponential generating function of $Q_m$ is $e^{zt}\operatorname{sech}(t)$. Averaging its translates in $z$ by $\pm1$ cancels the hyperbolic secant and yields $e^{zt}$. Consequently $LQ_m(z)=z^m$, an identity over the rationals which reduces modulo every odd prime. Now $L$ preserves the leading coefficient of each nonzero polynomial, so its kernel on $\F_p[z]$ is zero. Thus $P=Q_n-\varepsilon$. Since $\binom{p-1}{r}\equiv(-1)^r\bmod p$ and all odd-index Euler numbers vanish, this proves Theorem~\ref{poly}.
+
+\paragraph{Verification and attribution.}
+The accompanying Chinese proof gives another derivation by grouping permutation cycles according to their supports. Claude produced the cycle-support proof of both theorems and the Lean formalization of Theorem~\ref{main}. In review, GPT contributed the shift and telescoping argument for Theorem~\ref{main}. The polynomial inversion using $Q_m$ gives a short derivation of Theorem~\ref{poly} in this exposition. The Lean theorem \texttt{Sun48.sun\_conj\_4\_8\_i\_rat} checks the deduction of the original rational congruence with two explicit inputs, the permanent identity of \cite{SSX} and the hollow Cauchy determinant expansion. The polynomial theorem is proved above on paper. This manuscript is an AI-assisted working paper.
+\begin{thebibliography}{9}
+\bibitem{Sun} Z.-W. Sun, \emph{On some determinants and permanents}, Conjecture 4.8(i), \href{https://arxiv.org/abs/2207.13039v3}{arXiv:2207.13039v3}.
+\bibitem{SSX} Y.-F. She, Z.-W. Sun and W. Xia, \emph{A novel permanent identity with applications}, \href{https://arxiv.org/abs/2208.12167v2}{arXiv:2208.12167v2}.
+\bibitem{GLTW} X. Guo, X. Li, Z. Tao and T. Wei, \emph{The eigenvectors-eigenvalues identity and Sun's conjectures on determinants and permanents}, \href{https://arxiv.org/abs/2206.02592}{arXiv:2206.02592}.
+\bibitem{YZ} Y. Yang and Y. Zhang, \emph{Sun-type determinant and permanent congruences}, \href{https://arxiv.org/abs/2605.19502v3}{arXiv:2605.19502v3}.
+\end{thebibliography}
+\end{document}
