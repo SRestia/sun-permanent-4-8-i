@@ -1,6 +1,8 @@
 # A proof of Zhi-Wei Sun’s Conjecture 4.8(i) on derangements
 
-[English paper (PDF)](paper/sun-4-8-i.pdf) · [LaTeX](paper/sun-4-8-i.tex) · [中文说明](README.zh.md) · [中文证明](docs/proof.zh.md) · [Lean source](Sun48.lean) · [Verification](BUILD.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24887310.svg)](https://doi.org/10.5281/zenodo.24887310)
+
+[English paper (PDF)](paper/sun-4-8-i.pdf) · [LaTeX](paper/sun-4-8-i.tex) · Preprint: [doi:10.5281/zenodo.24887310](https://doi.org/10.5281/zenodo.24887310) · [中文说明](README.zh.md) · [中文证明](docs/proof.zh.md) · [Lean source](Sun48.lean) · [Verification](BUILD.md)
 
 For every odd prime $p$, let $D(p-1)$ be the derangements of $\{1,\ldots,p-1\}$. The working paper proves
 
