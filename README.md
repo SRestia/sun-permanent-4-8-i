@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24887310.svg)](https://doi.org/10.5281/zenodo.24887310)
 
+> **Project difficulty · v1　60/120 · 3-high**　No [v2 rating](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md) for this problem.
+
 [English paper (PDF)](paper/sun-4-8-i.pdf) · [LaTeX](paper/sun-4-8-i.tex) · Preprint: [doi:10.5281/zenodo.24887310](https://doi.org/10.5281/zenodo.24887310) · [中文说明](README.zh.md) · [中文证明](docs/proof.zh.md) · [Lean source](Sun48.lean) · [Verification](BUILD.md)
 
 For every odd prime $p$, let $D(p-1)$ be the derangements of $\{1,\ldots,p-1\}$. The working paper proves
@@ -18,6 +20,10 @@ The denominators are prime to $p$. Equivalently, the sum is the permanent of the
 Shuo Zhang coordinated and publishes this AI-assisted working paper. Claude developed the cycle-support proof and Lean code. GPT reviewed the proof, contributed the shift argument and prepared the English exposition. External peer review is pending. [Related results and literature check](verification/literature.md)
 
 ## Difficulty in our project
+
+### Original rating and scale (v1)
+
+Layers 3 and 4 retain their original ratings. See the [scope of v2](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md#覆盖范围).
 
 In our project this problem is rated **60/120, layer 3-high**.
 
